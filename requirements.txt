@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai>=1.51
+azure-identity>=1.19
+beautifulsoup4
+python-dotenv
+pydantic>=2.12
